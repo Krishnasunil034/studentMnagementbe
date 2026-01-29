@@ -1,0 +1,39 @@
+{
+  "students": [
+    {
+      "stdName": "yuio",
+      "phNO": "ghjk",
+      "email": "ghjnkm,",
+      "course": "7847",
+      "id": 2
+    },
+    {
+      "stdName": "yghuji",
+      "phNO": "ghjk",
+      "email": "ghj",
+      "course": "kghjk",
+      "id": 3
+    },
+    {
+      "stdName": "ghjkghjk",
+      "phNO": "hjk",
+      "email": "vbnm,",
+      "course": "vbnm,",
+      "id": 4
+    },
+    {
+      "stdName": "kjhgf",
+      "phNO": "7895456",
+      "email": "poigfdzxcvb",
+      "course": "hhhhhhhhh",
+      "id": 5
+    },
+    {
+      "stdName": "tryuio",
+      "phNO": "rdfgtyhujiko",
+      "email": "fghjk1844512",
+      "course": "7fghjk",
+      "id": 6
+    }
+  ]
+}
